@@ -132,4 +132,4 @@
 <li>
 <p>By visiting this page on our website: <a href="https://github.com/AlexPetrusca/Mephisto/issues/new" rel="external nofollow noopener" target="_blank">https://github.com/AlexPetrusca/Mephisto/issues/new</a></p>
 </li>
-</ul># 
+</ul>
