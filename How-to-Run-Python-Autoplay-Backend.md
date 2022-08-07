@@ -3,6 +3,8 @@ Prerequisite Steps:
 - Set up a local installation of Mephisto
 - Navigate to `src/scripts` through terminal
 
+---
+
 Install dependencies:
 ```bash
 pip3 install flask pyautogui
