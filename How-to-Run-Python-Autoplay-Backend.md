@@ -1,7 +1,7 @@
-Prerequisites:
-- install the latest version of Python 3
-- set up a local installation of Mephisto
-- navigate to `src/scripts` through terminal
+Prerequisite Steps:
+- Install the latest version of Python 3
+- Set up a local installation of Mephisto
+- Navigate to `src/scripts` through terminal
 
 Install dependencies:
 ```bash
